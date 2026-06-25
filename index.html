@@ -20,7 +20,6 @@
       <a href="#conditions" id="nav2">الشروط</a>
       <a href="#dropshipping" id="nav3">الدروبشيبينغ</a>
       <a href="#conclusion" id="nav4">الخاتمة</a>
-      <button class="lang-toggle" id="langBtn">Français</button>
     </nav>
   </div>
 </header>
@@ -208,125 +207,7 @@
 </footer>
 
 <script>
-// ===== LANG TOGGLE =====
-var langBtn = document.getElementById('langBtn');
-var currentLang = 'ar';
 
-var t = {
-  ar: {
-    'logo-text': 'الدليل',
-    nav1: 'بيع السلم', nav2: 'الشروط', nav3: 'الدروبشيبينغ', nav4: 'الخاتمة',
-    'hero-title': 'بيع <span class="highlight">السَّلَم</span><br>و <span class="highlight">الدروبشيبينغ</span>',
-    'hero-badge': 'دليل شرعي',
-    'hero-desc': 'افهم الأحكام الإسلامية لبيع السلم والدروبشيبينغ. دليل واضح ومنظم ومعتمد على القرآن والسنة.',
-    'hero-btn1': 'ابدأ القراءة', 'hero-btn2': 'الخاتمة',
-    'label-def': 'التعريف', 'sub-def': 'السلم هو عقد بيع يدفع فيه المشتري الثمن كاملاً مقدماً، بينما يلتزم البائع بتسليم سلعة محددة في وقت لاحق.',
-    'example-title': 'مثال تطبيقي', 'example-text': 'يدفع شخص 1000 درهم اليوم مقابل شراء 100 كيلوغرام من التمر بمواصفات محددة، ويتم تسليم التمر بعد شهر.',
-    'example-box': '✅ الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً',
-    'hadith-source': 'رواه البخاري ومسلم', 'hadith-meaning': 'عن ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم قال : « من أسلف في شيء فليسلف في كيل معلوم ووزن معلوم إلى أجل معلوم »',
-    'label-cond': 'الشروط', 'sub-cond': 'لصحة عقد السلم، يجب توفر هذه الشروط الأربعة الأساسية.',
-    'c1-title': 'دفع الثمن مقدماً', 'c1-text': 'يجب على المشتري دفع كامل الثمن عند إبرام العقد. لا يقبل التأجيل.',
-    'c2-title': 'تحديد السلعة بدقة', 'c2-text': 'يجب معرفة جميع صفاتها: النوع، الجودة، اللون، الحجم، الكمية.',
-    'c3-title': 'تحديد وقت التسليم', 'c3-text': 'يجب تحديد موعد واضح للتسليم.',
-    'c3-ok': '✅ صحيح:', 'c3-ok-text': 'التسليم بعد 30 يوماً',
-    'c3-no': '❌ غير صحيح:', 'c3-no-text': 'التسليم عندما تتوفر السلعة',
-    'c4-title': 'السلعة قابلة للوصف', 'c4-text': 'يجب أن تكون السلعة قابلة للوصف والتحديد: الملابس، الأجهزة، المواد الغذائية، المنتجات المصنعة.',
-    'label-drop': 'التحليل', 'sub-drop': 'للدروبشيبينغ أكثر من حالة. إليك التحليل المفصل لكل حالة وفق الضوابط الشرعية.',
-    'case1-title': 'الحالة الأولى — الدروبشيبينغ غير الجائز',
-    'case1-text': 'أن يعرض الشخص منتجاً للبيع، ثم عندما يدفع العميل المال يذهب ليشتري المنتج من المورد.',
-    'case1-problem': 'المشكلة:', 'case1-problem-text': 'أنه باع شيئاً لا يملكه.',
-    'case1-hadith-source': 'رواه أبو داود والترمذي',
-    'case2-title': 'الحالة الثانية — بطريقة بيع السلم',
-    'case2-text': 'يمكن أن يكون جائزاً إذا تحققت شروط بيع السلم:',
-    'case2-li1': 'يعرض البائع منتجاً في متجره',
-    'case2-li2': 'يدفع العميل الثمن مقدماً',
-    'case2-li3': 'تكون السلعة محددة بدقة (النوع، الموديل، اللون، الحجم، الجودة)',
-    'case2-li4': 'يحدد وقت التسليم (مثال: التسليم بعد 15 يوماً)',
-    'case2-li5': 'يلتزم البائع بتوفير المنتج وتسليمه',
-    'case3-title': 'الحالة الثالثة — عن طريق الوكالة',
-    'case3-text': 'يمكن للشخص أن يكون وسيطاً.',
-    'case3-example-label': 'مثال:',
-    'case3-example-text': 'يقول للعميل: « سأشتري لك هذا المنتج مقابل عمولة. »',
-    'case3-explanation': 'هنا هو لا يبيع منتجاً لا يملكه، بل يقدم خدمة شراء.',
-    'label-diagram': 'مخطط', 'sub-diagram': 'مسيرة السلم مبسطة في 4 خطوات.',
-    diag1: 'العميل يطلب<br>ويدفع مقدماً', diag2: 'مواصفات<br>دقيقة للسلعة',
-    diag3: 'مدة تسليم<br>محددة ومعروفة', diag4: 'البائع يسلم<br>السلعة في الأجل',
-    'label-conc': 'الخاتمة', 'sub-conc': 'ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.',
-    'conc1-status': '✅ حلال', 'conc1-title': 'بيع السلم',
-    'conc1-text': 'بيع السلم هو عقد حلال في الإسلام، <strong>بشرط</strong> توفر شروطه الأربعة: دفع الثمن مقدماً، تحديد السلعة بدقة، تحديد أجل التسليم، كون السلعة قابلة للوصف.',
-    'conc2-status': '⚠️ حسب الحالة', 'conc2-title': 'الدروبشيبينغ',
-    'conc2-no-label': '❌ غير جائز:', 'conc2-no-text': 'بيع منتجات لا يملكها الشخص بدون عقد صحيح.',
-    'conc2-yes-label': '✅ جائز:', 'conc2-yes-text': 'إذا كان بطريقة بيع السلم أو الوكالة.',
-    'conc2-agency-label': '🤝 الوكالة:', 'conc2-agency-text': 'العمل كوسيط مقابل عمولة.',
-    'rule-text': '« لا تَبِعْ ما ليس عندك » — القاعدة الذهبية، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.',
-    'footer-text': '© 2026 الدليل',
-    langBtn: 'Français'
-  },
-  fr: {
-    'logo-text': 'Le Guide',
-    nav1: 'Vente Salam', nav2: 'Conditions', nav3: 'Dropshipping', nav4: 'Conclusion',
-    'hero-title': 'Vente <span class="highlight">Salam</span><br>&amp; <span class="highlight">Dropshipping</span>',
-    'hero-badge': 'Guide religieux',
-    'hero-desc': 'Comprenez les règles islamiques du contrat Salam et du dropshipping. Un guide clair basé sur le Coran et la Sunna.',
-    'hero-btn1': '↓ Commencer', 'hero-btn2': 'Conclusion',
-    'label-def': 'Définition', 'sub-def': 'Le Salam est un contrat de vente où l\'acheteur paie le prix intégral d\'avance, tandis que le vendeur s\'engage à livrer une marchandise spécifiée à une date ultérieure.',
-    'example-title': 'Exemple concret', 'example-text': 'Une personne paie 1 000 dirhams aujourd\'hui pour acheter 100 kg de dattes avec des spécifications précises. La livraison aura lieu dans un mois.',
-    'example-box': '✅ Paiement aujourd\'hui → Livraison sous 30 jours → Prix et quantité fixés',
-    'hadith-source': 'Rapporté par Al-Bukhari et Muslim', 'hadith-meaning': 'D\'après Ibn Abbas, le Prophète ﷺ a dit : « Quiconque fait un Salam, que ce soit avec une mesure connue, un poids connu et un terme connu. »',
-    'label-cond': 'Conditions', 'sub-cond': 'Pour la validité du Salam, ces 4 conditions doivent être réunies.',
-    'c1-title': 'Paiement intégral', 'c1-text': 'L\'acheteur doit verser la totalité du prix au moment du contrat. Aucun paiement différé n\'est accepté.',
-    'c2-title': 'Spécification précise', 'c2-text': 'Toutes les caractéristiques doivent être déterminées : type, qualité, couleur, taille, quantité.',
-    'c3-title': 'Délai de livraison', 'c3-text': 'La date de livraison doit être clairement établie.',
-    'c3-ok': '✅ Correct :', 'c3-ok-text': 'Livraison sous 30 jours',
-    'c3-no': '❌ Incorrect :', 'c3-no-text': 'Livraison quand le produit sera disponible',
-    'c4-title': 'Bien descriptible', 'c4-text': 'Le bien doit pouvoir être décrit : vêtements, appareils, aliments, produits manufacturés.',
-    'label-drop': 'Analyse', 'sub-drop': 'Le dropshipping a plusieurs formes. Voici l\'analyse détaillée de chaque cas.',
-    'case1-title': 'Cas n°1 — Dropshipping non permis',
-    'case1-text': 'Une personne vend un produit, puis quand le client paie, elle l\'achète chez le fournisseur.',
-    'case1-problem': 'Problème :', 'case1-problem-text': 'Elle a vendu ce qu\'elle ne possédait pas.',
-    'case1-hadith-source': 'Rapporté par Abou Dawoud & Tirmidhi',
-    'case2-title': 'Cas n°2 — Via le contrat Salam',
-    'case2-text': 'Le dropshipping est permis si les conditions du Salam sont remplies :',
-    'case2-li1': 'Le vendeur présente un produit dans sa boutique',
-    'case2-li2': 'Le client paie le prix intégral d\'avance',
-    'case2-li3': 'Le produit est décrit précisément (type, modèle, couleur, taille, qualité)',
-    'case2-li4': 'Le délai est fixé (ex: livraison sous 15 jours)',
-    'case2-li5': 'Le vendeur s\'engage à fournir et livrer',
-    'case3-title': 'Cas n°3 — Par mandat (Agence)',
-    'case3-text': 'La personne peut agir comme intermédiaire.',
-    'case3-example-label': 'Exemple :',
-    'case3-example-text': 'Dire au client : « Je vais acheter ce produit pour toi contre une commission. »',
-    'case3-explanation': 'Ici, il ne vend pas ce qu\'il ne possède pas, il propose un service d\'achat.',
-    'label-diagram': 'Schéma', 'sub-diagram': 'Le parcours du Salam en 4 étapes.',
-    diag1: 'Client commande<br>et paie d\'avance', diag2: 'Spécifications<br>précises du produit',
-    diag3: 'Délai de livraison<br>fixé et connu', diag4: 'Vendeur livre<br>le produit à terme',
-    'label-conc': 'Conclusion', 'sub-conc': 'Résumé clair des règles islamiques pour le Salam et le Dropshipping.',
-    'conc1-status': '✅ Halal', 'conc1-title': 'Vente Salam',
-    'conc1-text': 'La vente Salam est un contrat licite en Islam, <strong>à condition</strong> que ses 4 conditions soient remplies.',
-    'conc2-status': '⚠️ Selon le cas', 'conc2-title': 'Dropshipping',
-    'conc2-no-label': '❌ Non permis :', 'conc2-no-text': 'Vendre sans posséder le produit.',
-    'conc2-yes-label': '✅ Permis :', 'conc2-yes-text': 'Via le contrat Salam ou le mandat.',
-    'conc2-agency-label': '🤝 Agence :', 'conc2-agency-text': 'Agir comme intermédiaire contre commission.',
-    'rule-text': '« Ne vends pas ce que tu ne possèdes pas. » — La règle d\'or, sauf dans les contrats autorisés par la Législation islamique comme le Salam.',
-    'footer-text': '© 2026 Le Guide',
-    langBtn: 'العربية'
-  }
-};
-
-function switchLang(lang) {
-  currentLang = lang;
-  var data = t[lang];
-  for (var key in data) {
-    var el = document.getElementById(key);
-    if (el) el.innerHTML = data[key];
-  }
-  document.documentElement.lang = lang === 'ar' ? 'ar' : 'fr';
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-}
-
-langBtn.addEventListener('click', function() {
-  switchLang(currentLang === 'ar' ? 'fr' : 'ar');
-});
 
 document.querySelectorAll('#nav a').forEach(function(a){
   a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')});
