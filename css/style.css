@@ -8,6 +8,8 @@ header{position:fixed;top:0;left:0;right:0;z-index:1000;background:#1f2125;borde
 nav{display:flex;align-items:center;gap:2px}
 nav a{color:rgba(232,237,245,0.6);text-decoration:none;font-size:14px;font-weight:500;padding:8px 16px;border-radius:8px}
 nav a:hover{color:#e8edf5;background:rgba(255,255,255,0.06)}
+.lang-toggle{background:rgba(44,164,171,0.12);border:1px solid rgba(44,164,171,0.25);color:#5eead4;padding:6px 14px;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;margin-right:6px;white-space:nowrap}
+.lang-toggle:hover{background:rgba(44,164,171,0.2)}
 .mobile-menu-btn{display:none;background:none;border:none;color:#e8edf5;font-size:26px;cursor:pointer;padding:4px;line-height:1}
 
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:110px 24px 70px;background:#1f2125;position:relative;overflow:hidden}
