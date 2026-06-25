@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>بيع السلم والدروبشيبينغ – دليل إسلامي</title>
+<title>بيع السلم والدروبشيبينغ – دليل</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
 <header>
   <div class="header-inner">
     <a href="#" class="logo">
-      <span class="logo-icon">&#x2734;</span>
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="7" fill="#2ca4ab"/><path d="M14 6l2.5 5.5L22 14l-5.5 2.5L14 22l-2.5-5.5L6 14l5.5-2.5L14 6z" fill="#fff"/></svg>
       <span>الدليل</span>
     </a>
     <button class="mobile-menu-btn" onclick="document.getElementById('nav').classList.toggle('open')">&#x2630;</button>
@@ -25,62 +25,64 @@
 </header>
 
 <section class="hero">
+  <div class="hero-bg"></div>
   <div class="hero-content">
-    <div class="hero-badge">&#x2728; دليل شامل</div>
+    <div class="hero-badge">دليل شرعي</div>
     <h1>بيع <span class="highlight">السَّلَم</span><br>و <span class="highlight">الدروبشيبينغ</span></h1>
     <p>افهم الأحكام الإسلامية لبيع السلم والدروبشيبينغ. دليل واضح ومنظم ومعتمد على القرآن والسنة.</p>
     <div class="hero-buttons">
       <a href="#salam" class="btn-primary">&#x2193; ابدأ القراءة</a>
-      <a href="#conclusion" class="btn-secondary">اذهب إلى الخاتمة</a>
+      <a href="#conclusion" class="btn-secondary">الخاتمة</a>
     </div>
   </div>
 </section>
 
 <section class="section" id="salam">
   <div class="section-inner">
-    <span class="section-label">&#x1F4D6; تعريف</span>
-    <h2>ما هو بيع <em>السَّلَم</em>؟</h2>
+    <span class="section-label">التعريف</span>
+    <h2>ما هو بيع السَّلَم؟</h2>
     <p class="subtitle">السلم هو عقد بيع يدفع فيه المشتري الثمن كاملاً مقدماً، بينما يلتزم البائع بتسليم سلعة محددة في وقت لاحق.</p>
 
     <div class="card">
-      <h3>&#x1F4A1; مثال تطبيقي</h3>
+      <div class="card-icon">&#x1F4A1;</div>
+      <h3>مثال تطبيقي</h3>
       <p>يدفع شخص 1000 درهم اليوم مقابل شراء 100 كيلوغرام من التمر بمواصفات محددة، ويتم تسليم التمر بعد شهر.</p>
-      <div class="example">&#x2705; الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً</div>
+      <div class="card-example">&#x2705; الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً</div>
     </div>
 
     <div class="hadith-box">
-      <div class="arabic">مَن أسلفَ في شيءٍ فليسلفْ في كيلٍ معلومٍ، ووزنٍ معلومٍ، إلى أجلٍ معلومٍ</div>
-      <div class="source">— رواه البخاري ومسلم</div>
-      <div class="meaning">&#x1F4AD; « من أسلف في شيء فليسلف في كيل معلوم، ووزن معلوم، إلى أجل معلوم »</div>
+      <p class="hadith-source">رواه البخاري ومسلم</p>
+      <div class="hadith-arabic">مَن أسلفَ في شيءٍ فليسلفْ في كيلٍ معلومٍ، ووزنٍ معلومٍ، إلى أجلٍ معلومٍ</div>
+      <p class="hadith-meaning">عن ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم قال : « من أسلف في شيء فليسلف في كيل معلوم ووزن معلوم إلى أجل معلوم »</p>
     </div>
   </div>
 </section>
 
-<section class="section section-white" id="conditions">
+<section class="section section-alt" id="conditions">
   <div class="section-inner">
-    <span class="section-label">&#x1F9F0; الشروط</span>
+    <span class="section-label">الشروط</span>
     <h2>شروط بيع السلم</h2>
     <p class="subtitle">لصحة عقد السلم، يجب توفر هذه الشروط الأربعة الأساسية.</p>
 
     <div class="grid-4">
-      <div class="card">
+      <div class="card card-condition">
         <div class="num">1</div>
         <h4>دفع الثمن مقدماً</h4>
         <p>يجب على المشتري دفع كامل الثمن عند إبرام العقد. لا يقبل التأجيل.</p>
       </div>
-      <div class="card">
+      <div class="card card-condition">
         <div class="num">2</div>
         <h4>تحديد السلعة بدقة</h4>
         <p>يجب معرفة جميع صفاتها: النوع، الجودة، اللون، الحجم، الكمية.</p>
       </div>
-      <div class="card">
+      <div class="card card-condition">
         <div class="num">3</div>
         <h4>تحديد وقت التسليم</h4>
-        <p>يجب تحديد موعد واضح للتسليم.<br>
-        <span class="ok">&#x2705; صحيح: التسليم بعد 30 يوماً</span><br>
-        <span class="no">&#x274C; غير صحيح: التسليم عندما تتوفر السلعة</span></p>
+        <p>يجب تحديد موعد واضح للتسليم.</p>
+        <p><span class="ok">&#x2705; صحيح:</span> التسليم بعد 30 يوماً</p>
+        <p><span class="no">&#x274C; غير صحيح:</span> التسليم عندما تتوفر السلعة</p>
       </div>
-      <div class="card">
+      <div class="card card-condition">
         <div class="num">4</div>
         <h4>السلعة قابلة للوصف</h4>
         <p>يجب أن تكون السلعة قابلة للوصف والتحديد: الملابس، الأجهزة، المواد الغذائية، المنتجات المصنعة.</p>
@@ -91,14 +93,14 @@
 
 <section class="section" id="dropshipping">
   <div class="section-inner">
-    <span class="section-label">&#x1F6D2; تحليل</span>
+    <span class="section-label">التحليل</span>
     <h2>هل الدروبشيبينغ حلال؟</h2>
     <p class="subtitle">للدروبشيبينغ أكثر من حالة. إليك التحليل المفصل لكل حالة وفق الضوابط الشرعية.</p>
 
     <div class="cases">
-      <details class="case-card haram" open>
+      <details class="case-card" open>
         <summary>
-          <span class="icon-x">&#x274C;</span>
+          <span class="case-icon case-icon-red">&#x274C;</span>
           <span>الحالة الأولى — الدروبشيبينغ غير الجائز</span>
         </summary>
         <div class="case-body">
@@ -108,9 +110,9 @@
         </div>
       </details>
 
-      <details class="case-card halal">
+      <details class="case-card">
         <summary>
-          <span class="icon-check">&#x2705;</span>
+          <span class="case-icon case-icon-green">&#x2705;</span>
           <span>الحالة الثانية — بطريقة بيع السلم</span>
         </summary>
         <div class="case-body">
@@ -125,9 +127,9 @@
         </div>
       </details>
 
-      <details class="case-card agency">
+      <details class="case-card">
         <summary>
-          <span class="icon-hand">&#x1F91D;</span>
+          <span class="case-icon case-icon-blue">&#x1F91D;</span>
           <span>الحالة الثالثة — عن طريق الوكالة</span>
         </summary>
         <div class="case-body">
@@ -140,10 +142,10 @@
   </div>
 </section>
 
-<section class="section section-white">
+<section class="section section-alt">
   <div class="section-inner">
-    <span class="section-label">&#x1F9E9; مخطط</span>
-    <h2>مخطط توضيحي</h2>
+    <span class="section-label">مخطط</span>
+    <h2>خطوات عقد السلم</h2>
     <p class="subtitle">مسيرة السلم مبسطة في 4 خطوات.</p>
 
     <div class="diagram">
@@ -172,22 +174,22 @@
 
 <section class="section section-dark" id="conclusion">
   <div class="section-inner">
-    <span class="section-label" style="color:#5eead4;">&#x1F3AF; الخاتمة</span>
-    <h2 style="color:#fff;">الخلاصة</h2>
-    <p class="subtitle" style="color:rgba(255,255,255,0.5);">ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.</p>
+    <span class="section-label" style="color:#5eead4;">الخاتمة</span>
+    <h2>الخلاصة</h2>
+    <p class="subtitle" style="color:rgba(255,255,255,0.4);">ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.</p>
 
     <div class="grid-2">
       <div class="card-dark">
-        <span class="tag tag-halal">&#x2705; حلال</span>
+        <span class="tag" style="background:rgba(44,164,171,0.12);color:#5eead4;">&#x2705; حلال</span>
         <h3>بيع السلم</h3>
         <p>بيع السلم هو عقد حلال في الإسلام، <strong>بشرط</strong> توفر شروطه الأربعة: دفع الثمن مقدماً، تحديد السلعة بدقة، تحديد أجل التسليم، كون السلعة قابلة للوصف.</p>
       </div>
       <div class="card-dark">
-        <span class="tag tag-mixed">&#x26A0;&#xFE0F; حسب الحالة</span>
+        <span class="tag" style="background:rgba(255,179,0,0.12);color:#fde68a;">&#x26A0; حسب الحالة</span>
         <h3>الدروبشيبينغ</h3>
         <p>
-          <span style="color:#fca5a5;">&#x274C; غير جائز:</span> بيع منتجات لا يملكها الشخص بدون عقد صحيح.<br>
-          <span style="color:#86efac;">&#x2705; جائز:</span> إذا كان بطريقة بيع السلم أو الوكالة.<br>
+          <span style="color:#f87171;">&#x274C; غير جائز:</span> بيع منتجات لا يملكها الشخص بدون عقد صحيح.<br>
+          <span style="color:#5eead4;">&#x2705; جائز:</span> إذا كان بطريقة بيع السلم أو الوكالة.<br>
           <span style="color:#93c5fd;">&#x1F91D; الوكالة:</span> العمل كوسيط مقابل عمولة.
         </p>
       </div>
@@ -195,7 +197,7 @@
 
     <div class="rule-box">
       <div class="rule-arabic">لا تَبِعْ ما ليس عندَك</div>
-      <p>« لا تَبِعْ ما ليس عندك » — <strong>القاعدة الذهبية</strong>، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.</p>
+      <p>« لا تَبِعْ ما ليس عندك » — القاعدة الذهبية، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.</p>
     </div>
   </div>
 </section>
@@ -205,10 +207,8 @@
 </footer>
 
 <script>
-document.querySelectorAll('#nav a').forEach(function(a) {
-  a.addEventListener('click', function() {
-    document.getElementById('nav').classList.remove('open');
-  });
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')});
 });
 </script>
 </body>
