@@ -1,32 +1,22 @@
-# Guide Islamique : Vente Salam & Dropshipping
+# بيع السلم والدروبشيبينغ – دليل إسلامي
 
-Site responsive bilingue (français/arabe) expliquant les règles islamiques du contrat **Salam** et du **Dropshipping**.
+موقع خفيف وسريع بالكامل بالعربية، يشرح أحكام بيع السلم والدروبشيبينغ.
 
-## Structure
+## هيكل المشروع
 
 ```
-├── index.html       # Page principale
-├── css/
-│   └── style.css    # Styles
-├── js/
-│   └── script.js    # Logique (langue, animations, menu)
+├── index.html       # الصفحة الرئيسية (10 كيلوبايت)
+├── css/style.css    # التنسيقات (7.6 كيلوبايت)
 └── README.md
 ```
 
-## Utilisation
+## المميزات
 
-1. Ouvre `index.html` dans un navigateur
-2. Bascule français/arabe avec le bouton en haut à droite
-3. Clique sur les cartes "Cas" pour dérouler le contenu
+- خفيف جداً (بدون خطوط خارجية، بدون جافاسكريبت ثقيل، بدون أنيميشن)
+- متجاوب مع الجوال والكمبيوتر
+- يدعم RTL العربية
+- يعمل بدون إنترنت
 
-## Contenu
+## الاستخدام
 
-- Définition du Salam avec hadith
-- 4 conditions de validité
-- 3 cas du dropshipping analysés
-- Schéma récapitulatif
-- Conclusion avec synthèse
-
-## Licence
-
-Libre d'utilisation à but éducatif.
+افتح `index.html` في أي متصفح.

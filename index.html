@@ -1,221 +1,215 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vente Salam & Dropshipping – Guide Islamique</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<title>بيع السلم والدروبشيبينغ – دليل إسلامي</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header id="header">
+<header>
   <div class="header-inner">
     <a href="#" class="logo">
-      <div class="logo-icon">&#x2734;</div>
-      <span id="logo-text">Fiqh<span style="color:#fff;">Guide</span></span>
+      <span class="logo-icon">&#x2734;</span>
+      <span>الدليل الفقهي</span>
     </a>
-    <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu">&#x2630;</button>
+    <button class="mobile-menu-btn" onclick="document.getElementById('nav').classList.toggle('open')">&#x2630;</button>
     <nav id="nav">
-      <a id="nav1" href="#salam">Vente Salam</a>
-      <a id="nav2" href="#conditions">Conditions</a>
-      <a id="nav3" href="#dropshipping">Dropshipping</a>
-      <a id="nav4" href="#conclusion">Conclusion</a>
-      <button class="lang-toggle" id="langToggle">&#x1F1E6;&#x1F1EA; العربية</button>
+      <a href="#salam">بيع السلم</a>
+      <a href="#conditions">الشروط</a>
+      <a href="#dropshipping">الدروبشيبينغ</a>
+      <a href="#conclusion">الخاتمة</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-content fade-in">
-    <div class="hero-badge" id="hero-badge">&#x2728; Guide Complet</div>
-    <h1>
-      <span id="hero-title-part1">Vente </span>
-      <span class="highlight" id="hero-title-hl1">Salam</span>
-      <span id="hero-title-part2"><br>&amp; </span>
-      <span class="highlight" id="hero-title-hl2">Dropshipping</span>
-    </h1>
-    <p id="hero-desc">Comprenez les règles islamiques de la vente Salam et du dropshipping. Un guide clair, structuré et authentique basé sur le Coran et la Sunna.</p>
+  <div class="hero-content">
+    <div class="hero-badge">&#x2728; دليل شامل</div>
+    <h1>بيع <span class="highlight">السَّلَم</span><br>و <span class="highlight">الدروبشيبينغ</span></h1>
+    <p>افهم الأحكام الإسلامية لبيع السلم والدروبشيبينغ. دليل واضح ومنظم ومعتمد على القرآن والسنة.</p>
     <div class="hero-buttons">
-      <a href="#salam" class="btn-primary" id="hero-btn1">&#x2193; Commencer la lecture</a>
-      <a href="#conclusion" class="btn-secondary" id="hero-btn2">Aller à la conclusion</a>
+      <a href="#salam" class="btn-primary">&#x2193; ابدأ القراءة</a>
+      <a href="#conclusion" class="btn-secondary">اذهب إلى الخاتمة</a>
     </div>
   </div>
 </section>
 
-<section class="section salam-section" id="salam">
-  <div class="section-inner fade-in">
-    <span class="section-label" id="section-label-def">&#x1F4D6; Définition</span>
-    <h2><span id="section-title-p1">Qu'est-ce que la vente </span><em id="section-title-em">Salam</em><span id="section-title-p2"> ?</span></h2>
-    <p class="subtitle" id="section-sub">Le Salam est un contrat de vente où l'acheteur paie le prix intégral d'avance, tandis que le vendeur s'engage à livrer une marchandise spécifiée à une date ultérieure.</p>
+<section class="section" id="salam">
+  <div class="section-inner">
+    <span class="section-label">&#x1F4D6; تعريف</span>
+    <h2>ما هو بيع <em>السَّلَم</em>؟</h2>
+    <p class="subtitle">السلم هو عقد بيع يدفع فيه المشتري الثمن كاملاً مقدماً، بينما يلتزم البائع بتسليم سلعة محددة في وقت لاحق.</p>
 
-    <div class="definition-card">
-      <h3 id="example-title">&#x1F4A1; Exemple concret</h3>
-      <p id="example-text">Une personne paie 1 000 dirhams aujourd'hui pour acheter 100 kg de dattes avec des spécifications précises. La livraison des dattes aura lieu dans un mois.</p>
-      <div class="example" id="example-box">&#x2705; Paiement aujourd'hui &rarr; Livraison dans 30 jours &rarr; Prix et quantité fixés à l'avance</div>
+    <div class="card">
+      <h3>&#x1F4A1; مثال تطبيقي</h3>
+      <p>يدفع شخص 1000 درهم اليوم مقابل شراء 100 كيلوغرام من التمر بمواصفات محددة، ويتم تسليم التمر بعد شهر.</p>
+      <div class="example">&#x2705; الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً</div>
     </div>
 
     <div class="hadith-box">
       <div class="arabic">مَن أسلفَ في شيءٍ فليسلفْ في كيلٍ معلومٍ، ووزنٍ معلومٍ، إلى أجلٍ معلومٍ</div>
-      <div class="source" id="hadith-source">&mdash; Rapporté par Al-Bukhari et Muslim</div>
-      <div class="meaning" id="hadith-meaning">&#x1F4AD; « Quiconque fait un Salam sur un produit, que ce soit avec une mesure connue, un poids connu, et un terme connu. »</div>
+      <div class="source">— رواه البخاري ومسلم</div>
+      <div class="meaning">&#x1F4AD; « من أسلف في شيء فليسلف في كيل معلوم، ووزن معلوم، إلى أجل معلوم »</div>
     </div>
   </div>
 </section>
 
-<section class="section" style="background:#fff;" id="conditions">
-  <div class="section-inner fade-in">
-    <span class="section-label" id="label-conditions">&#x1F9F0; Conditions</span>
-    <h2 id="conditions-title">Les conditions du Salam</h2>
-    <p class="subtitle" id="conditions-sub">Pour que la vente Salam soit valide, ces 4 conditions essentielles doivent être réunies.</p>
+<section class="section section-white" id="conditions">
+  <div class="section-inner">
+    <span class="section-label">&#x1F9F0; الشروط</span>
+    <h2>شروط بيع السلم</h2>
+    <p class="subtitle">لصحة عقد السلم، يجب توفر هذه الشروط الأربعة الأساسية.</p>
 
-    <div class="conditions-grid">
-      <div class="condition-card">
-        <div class="condition-num">1</div>
-        <h4 id="cond1-title">Paiement intégral d'avance</h4>
-        <p id="cond1-text">L'acheteur doit verser la totalité du prix au moment de la conclusion du contrat. Aucun paiement différé n'est accepté.</p>
+    <div class="grid-4">
+      <div class="card">
+        <div class="num">1</div>
+        <h4>دفع الثمن مقدماً</h4>
+        <p>يجب على المشتري دفع كامل الثمن عند إبرام العقد. لا يقبل التأجيل.</p>
       </div>
-      <div class="condition-card">
-        <div class="condition-num">2</div>
-        <h4 id="cond2-title">Spécification précise du bien</h4>
-        <p id="cond2-text">Toutes les caractéristiques doivent être déterminées : type, qualité, couleur, taille, quantité.</p>
+      <div class="card">
+        <div class="num">2</div>
+        <h4>تحديد السلعة بدقة</h4>
+        <p>يجب معرفة جميع صفاتها: النوع، الجودة، اللون، الحجم، الكمية.</p>
       </div>
-      <div class="condition-card">
-        <div class="condition-num">3</div>
-        <h4 id="cond3-title">Délai de livraison défini</h4>
-        <p id="cond3-text">La date de livraison doit être clairement établie.<br>
-        <span class="correct" id="cond3-correct">&#x2705; Correct : Livraison sous 30 jours</span><br>
-        <span class="incorrect" id="cond3-incorrect">&#x274C; Incorrect : Livraison quand le produit sera disponible</span></p>
+      <div class="card">
+        <div class="num">3</div>
+        <h4>تحديد وقت التسليم</h4>
+        <p>يجب تحديد موعد واضح للتسليم.<br>
+        <span class="ok">&#x2705; صحيح: التسليم بعد 30 يوماً</span><br>
+        <span class="no">&#x274C; غير صحيح: التسليم عندما تتوفر السلعة</span></p>
       </div>
-      <div class="condition-card">
-        <div class="condition-num">4</div>
-        <h4 id="cond4-title">Bien descriptible</h4>
-        <p id="cond4-text">Le bien doit pouvoir être décrit précisément : vêtements, appareils, denrées alimentaires, produits manufacturés.</p>
+      <div class="card">
+        <div class="num">4</div>
+        <h4>السلعة قابلة للوصف</h4>
+        <p>يجب أن تكون السلعة قابلة للوصف والتحديد: الملابس، الأجهزة، المواد الغذائية، المنتجات المصنعة.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section drop-section" id="dropshipping">
-  <div class="section-inner fade-in">
-    <span class="section-label" id="label-drop">&#x1F6D2; Analyse</span>
-    <h2 id="drop-title">Le Dropshipping est-il Halal ?</h2>
-    <p class="subtitle" id="drop-sub">Le dropshipping peut prendre plusieurs formes. Voici l'analyse détaillée de chaque cas selon les principes islamiques.</p>
+<section class="section" id="dropshipping">
+  <div class="section-inner">
+    <span class="section-label">&#x1F6D2; تحليل</span>
+    <h2>هل الدروبشيبينغ حلال؟</h2>
+    <p class="subtitle">للدروبشيبينغ أكثر من حالة. إليك التحليل المفصل لكل حالة وفق الضوابط الشرعية.</p>
 
     <div class="cases">
-      <div class="case-card haram open">
-        <div class="case-header" onclick="this.parentElement.classList.toggle('open')">
-          <div class="icon">&#x274C;</div>
-          <h3 id="case1-title">Cas n&deg;1 &mdash; Dropshipping non permissible</h3>
-          <span class="toggle-arrow">&#x25BC;</span>
-        </div>
+      <details class="case-card haram" open>
+        <summary>
+          <span class="icon-x">&#x274C;</span>
+          <span>الحالة الأولى — الدروبشيبينغ غير الجائز</span>
+        </summary>
         <div class="case-body">
-          <p id="case1-text">Une personne propose un produit à la vente, puis lorsque le client paie, elle achète le produit chez le fournisseur.</p>
-          <p><strong id="case1-problem">Probl&egrave;me :</strong> Elle a vendu ce qu'elle ne possédait pas.</p>
-          <blockquote id="case1-hadith">&#x201C;Ne vends pas ce que tu ne possèdes pas.&#x201D; &mdash; Abou Dawoud &amp; Tirmidhi</blockquote>
+          <p>أن يعرض الشخص منتجاً للبيع، ثم عندما يدفع العميل المال يذهب ليشتري المنتج من المورد.</p>
+          <p><strong>المشكلة:</strong> أنه باع شيئاً لا يملكه.</p>
+          <blockquote>« لا تَبِعْ ما ليس عندك » — رواه أبو داود والترمذي</blockquote>
         </div>
-      </div>
+      </details>
 
-      <div class="case-card halal">
-        <div class="case-header" onclick="this.parentElement.classList.toggle('open')">
-          <div class="icon">&#x2705;</div>
-          <h3 id="case2-title">Cas n&deg;2 &mdash; Via le contrat Salam</h3>
-          <span class="toggle-arrow">&#x25BC;</span>
-        </div>
+      <details class="case-card halal">
+        <summary>
+          <span class="icon-check">&#x2705;</span>
+          <span>الحالة الثانية — بطريقة بيع السلم</span>
+        </summary>
         <div class="case-body">
-          <p id="case2-text">Le dropshipping peut être permissible si les conditions du Salam sont remplies :</p>
+          <p>يمكن أن يكون جائزاً إذا تحققت شروط بيع السلم:</p>
           <ul>
-            <li id="case2-li1">Le vendeur présente un produit dans sa boutique</li>
-            <li id="case2-li2">Le client paie le prix intégral d'avance</li>
-            <li id="case2-li3">Le produit est décrit avec précision (type, modèle, couleur, taille, qualité)</li>
-            <li id="case2-li4">Le délai de livraison est fixé (ex: livraison sous 15 jours)</li>
-            <li id="case2-li5">Le vendeur s'engage à fournir le produit et à le livrer</li>
+            <li>يعرض البائع منتجاً في متجره</li>
+            <li>يدفع العميل الثمن مقدماً</li>
+            <li>تكون السلعة محددة بدقة (النوع، الموديل، اللون، الحجم، الجودة)</li>
+            <li>يحدد وقت التسليم (مثال: التسليم بعد 15 يوماً)</li>
+            <li>يلتزم البائع بتوفير المنتج وتسليمه</li>
           </ul>
         </div>
-      </div>
+      </details>
 
-      <div class="case-card agency">
-        <div class="case-header" onclick="this.parentElement.classList.toggle('open')">
-          <div class="icon">&#x1F91D;</div>
-          <h3 id="case3-title">Cas n&deg;3 &mdash; Par mandat (Agence)</h3>
-          <span class="toggle-arrow">&#x25BC;</span>
-        </div>
+      <details class="case-card agency">
+        <summary>
+          <span class="icon-hand">&#x1F91D;</span>
+          <span>الحالة الثالثة — عن طريق الوكالة</span>
+        </summary>
         <div class="case-body">
-          <p id="case3-text">La personne peut agir comme intermédiaire.</p>
-          <p><strong id="case3-example">Exemple :</strong> <em>&#x201C;Je vais acheter ce produit pour toi moyennant une commission.&#x201D;</em></p>
-          <p id="case3-explanation">Ici, il ne vend pas un produit qu'il ne possède pas, il propose un service d'achat.</p>
+          <p>يمكن للشخص أن يكون وسيطاً.</p>
+          <p><strong>مثال:</strong> يقول للعميل: « سأشتري لك هذا المنتج مقابل عمولة. »</p>
+          <p>هنا هو لا يبيع منتجاً لا يملكه، بل يقدم خدمة شراء.</p>
         </div>
-      </div>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="section diagram-section">
-  <div class="section-inner fade-in">
-    <span class="section-label" id="label-diagram">&#x1F9E9; Résumé</span>
-    <h2 id="diagram-title">Schéma récapitulatif</h2>
-    <p class="subtitle" id="diagram-sub">Le parcours du Salam simplifié en 4 étapes.</p>
+<section class="section section-white">
+  <div class="section-inner">
+    <span class="section-label">&#x1F9E9; مخطط</span>
+    <h2>مخطط توضيحي</h2>
+    <p class="subtitle">مسيرة السلم مبسطة في 4 خطوات.</p>
 
     <div class="diagram">
-      <div class="diagram-step">
+      <div class="step">
         <div class="step-num">1</div>
-        <p id="diag1">Client commande<br>et paie d'avance</p>
+        <p>العميل يطلب<br>ويدفع مقدماً</p>
       </div>
-      <span class="diagram-arrow">&#x2192;</span>
-      <div class="diagram-step">
+      <span class="arrow">&#x2190;</span>
+      <div class="step">
         <div class="step-num">2</div>
-        <p id="diag2">Spécifications<br>précises du produit</p>
+        <p>مواصفات<br>دقيقة للسلعة</p>
       </div>
-      <span class="diagram-arrow">&#x2192;</span>
-      <div class="diagram-step">
+      <span class="arrow">&#x2190;</span>
+      <div class="step">
         <div class="step-num">3</div>
-        <p id="diag3">Délai de livraison<br>fixé et connu</p>
+        <p>مدة تسليم<br>محددة ومعروفة</p>
       </div>
-      <span class="diagram-arrow">&#x2192;</span>
-      <div class="diagram-step">
+      <span class="arrow">&#x2190;</span>
+      <div class="step">
         <div class="step-num">4</div>
-        <p id="diag4">Vendeur livre<br>le produit à terme</p>
+        <p>البائع يسلم<br>السلعة في الأجل</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section conclusion-section" id="conclusion">
-  <div class="section-inner fade-in">
-    <span class="section-label" id="label-conclusion">&#x1F3AF; Conclusion</span>
-    <h2 style="color:#fff;" id="conclusion-title">Ce qu'il faut retenir</h2>
-    <p class="subtitle" style="color:rgba(255,255,255,0.5);" id="conclusion-sub">Synthèse claire des règles islamiques pour le Salam et le Dropshipping.</p>
+<section class="section section-dark" id="conclusion">
+  <div class="section-inner">
+    <span class="section-label" style="color:#5eead4;">&#x1F3AF; الخاتمة</span>
+    <h2 style="color:#fff;">الخلاصة</h2>
+    <p class="subtitle" style="color:rgba(255,255,255,0.5);">ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.</p>
 
-    <div class="conclusion-grid">
-      <div class="conclusion-card">
-        <div class="status halal" id="conc1-status">&#x2705; Halal</div>
-        <h3 id="conc1-title">Vente Salam</h3>
-        <p id="conc1-text">La vente Salam est un contrat parfaitement licite en Islam, <strong>à condition</strong> que ses 4 conditions soient remplies : paiement d'avance, spécification précise, délai fixé, bien descriptible.</p>
+    <div class="grid-2">
+      <div class="card-dark">
+        <span class="tag tag-halal">&#x2705; حلال</span>
+        <h3>بيع السلم</h3>
+        <p>بيع السلم هو عقد حلال في الإسلام، <strong>بشرط</strong> توفر شروطه الأربعة: دفع الثمن مقدماً، تحديد السلعة بدقة، تحديد أجل التسليم، كون السلعة قابلة للوصف.</p>
       </div>
-      <div class="conclusion-card">
-        <div class="status mixed" id="conc2-status">&#x26A0;&#xFE0F; Selon le cas</div>
-        <h3 id="conc2-title">Dropshipping</h3>
+      <div class="card-dark">
+        <span class="tag tag-mixed">&#x26A0;&#xFE0F; حسب الحالة</span>
+        <h3>الدروبشيبينغ</h3>
         <p>
-          <span id="conc2-text1"><strong style="color:#fca5a5;">&#x274C; Non permissible :</strong> Vendre sans posséder le produit.<br></span>
-          <span id="conc2-text2"><strong style="color:#86efac;">&#x2705; Permissible :</strong> Via le contrat Salam ou le mandat (agence).<br></span>
-          <span id="conc2-text3"><strong style="color:#93c5fd;">&#x1F91D; Agence :</strong> Agir comme intermédiaire moyennant commission.</span>
+          <span style="color:#fca5a5;">&#x274C; غير جائز:</span> بيع منتجات لا يملكها الشخص بدون عقد صحيح.<br>
+          <span style="color:#86efac;">&#x2705; جائز:</span> إذا كان بطريقة بيع السلم أو الوكالة.<br>
+          <span style="color:#93c5fd;">&#x1F91D; الوكالة:</span> العمل كوسيط مقابل عمولة.
         </p>
       </div>
     </div>
 
-    <div class="conclusion-rule">
-      <div class="arabic-rule">لا تَبِعْ ما ليس عندَك</div>
-      <p id="rule-text">&#x201C;Ne vends pas ce que tu ne possèdes pas.&#x201D; &mdash; <strong>Règle d'or</strong>, sauf dans les contrats autorisés par la Législation islamique comme le Salam avec ses conditions.</p>
+    <div class="rule-box">
+      <div class="rule-arabic">لا تَبِعْ ما ليس عندَك</div>
+      <p>« لا تَبِعْ ما ليس عندك » — <strong>القاعدة الذهبية</strong>، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.</p>
     </div>
   </div>
 </section>
 
 <footer>
-  <p id="footer-text">&copy; 2026 FiqhGuide &mdash; Ce guide est fourni à titre informatif. Pour des avis juridiques individuels, consultez un savant qualifié.</p>
+  <p>&copy; 2026 الدليل الفقهي — هذا الدليل لأغراض إعلامية. للفتاوى الفردية، استشر عالماً مؤهلاً.</p>
 </footer>
 
-<script src="js/script.js"></script>
+<script>
+document.querySelectorAll('#nav a').forEach(function(a) {
+  a.addEventListener('click', function() {
+    document.getElementById('nav').classList.remove('open');
+  });
+});
+</script>
 </body>
 </html>
