@@ -3,215 +3,277 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>بيع السلم والدروبشيبينغ – دليل</title>
+<title>بيع السلم والدروبشيبينغ — دليل</title>
 <link rel="stylesheet" href="css/style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
+<!-- ===== HEADER ===== -->
 <header>
   <div class="header-inner">
-    <a href="#" class="logo">
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="7" fill="#2ca4ab"/><path d="M14 6l2.5 5.5L22 14l-5.5 2.5L14 22l-2.5-5.5L6 14l5.5-2.5L14 6z" fill="#fff"/></svg>
-      <span id="logo-text">الدليل</span>
-    </a>
-    <button class="mobile-menu-btn" onclick="document.getElementById('nav').classList.toggle('open')">&#x2630;</button>
-    <nav id="nav">
-      <a href="#salam" id="nav1">بيع السلم</a>
-      <a href="#conditions" id="nav2">الشروط</a>
-      <a href="#dropshipping" id="nav3">الدروبشيبينغ</a>
-      <a href="#conclusion" id="nav4">الخاتمة</a>
-    </nav>
+    <a href="#" class="logo">الدليل</a>
+    <div class="header-right" id="nav">
+      <a href="#salam">بيع السلم</a>
+      <a href="#conditions">الشروط</a>
+      <a href="#dropshipping">الدروبشيبينغ</a>
+      <a href="#conclusion">الخاتمة</a>
+    </div>
+    <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu">+</button>
   </div>
 </header>
 
+<!-- ===== HERO ===== -->
 <section class="hero">
   <div class="hero-bg"></div>
-  <div class="hero-content">
-    <div class="hero-badge" id="hero-badge">دليل شرعي</div>
-    <h1 id="hero-title">بيع <span class="highlight">السَّلَم</span><br>و <span class="highlight">الدروبشيبينغ</span></h1>
-    <p id="hero-desc">افهم الأحكام الإسلامية لبيع السلم والدروبشيبينغ. دليل واضح ومنظم ومعتمد على القرآن والسنة.</p>
-    <div class="hero-buttons">
-      <a href="#salam" class="btn-primary" id="hero-btn1">ابدأ القراءة</a>
-      <a href="#conclusion" class="btn-secondary" id="hero-btn2">الخاتمة</a>
-    </div>
+  <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+    <span class="hero-badge">دليل شرعي</span>
+    <h1>بيع <span class="highlight">السَّلَم</span><br>و <span class="highlight">الدروبشيبينغ</span></h1>
+    <p>افهم الأحكام الإسلامية لبيع السلم والدروبشيبينغ. دليل واضح ومنظم ومعتمد على القرآن والسنة.</p>
+    <a href="#salam" class="hero-btn">ابدأ القراءة <span class="arrow">←</span></a>
   </div>
 </section>
 
+<!-- ===== DEFINITION ===== -->
 <section class="section" id="salam">
   <div class="section-inner">
-    <span class="section-label" id="label-def">التعريف</span>
-    <h2 id="title-def">ما هو بيع السَّلَم؟</h2>
-    <p class="subtitle" id="sub-def">السلم هو عقد بيع يدفع فيه المشتري الثمن كاملاً مقدماً، بينما يلتزم البائع بتسليم سلعة محددة في وقت لاحق.</p>
-
-    <div class="card">
-      <div class="card-icon">&#x1F4A1;</div>
-      <h3 id="example-title">مثال تطبيقي</h3>
-      <p id="example-text">يدفع شخص 1000 درهم اليوم مقابل شراء 100 كيلوغرام من التمر بمواصفات محددة، ويتم تسليم التمر بعد شهر.</p>
-      <div class="card-example" id="example-box">&#x2705; الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً</div>
-    </div>
-
-    <div class="hadith-box">
-      <p class="hadith-source" id="hadith-source">رواه البخاري ومسلم</p>
-      <div class="hadith-arabic">مَن أسلفَ في شيءٍ فليسلفْ في كيلٍ معلومٍ، ووزنٍ معلومٍ، إلى أجلٍ معلومٍ</div>
-      <p class="hadith-meaning" id="hadith-meaning">عن ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم قال : « من أسلف في شيء فليسلف في كيل معلوم ووزن معلوم إلى أجل معلوم »</p>
+    <span class="section-label">التعريف</span>
+    <div class="split">
+      <div class="split-text" data-aos="fade-up">
+        <h3>ما هو بيع <span style="color:#C9A84C">السَّلَم</span>؟</h3>
+        <p>السلم هو عقد بيع يدفع فيه المشتري الثمن كاملاً مقدماً، بينما يلتزم البائع بتسليم سلعة محددة في وقت لاحق.</p>
+        <p>يدفع شخص 1000 درهم اليوم مقابل شراء 100 كيلوغرام من التمر بمواصفات محددة، ويتم تسليم التمر بعد شهر.</p>
+        <div style="background:#f8f8f8;padding:24px;border-radius:4px;margin-top:24px;border-right:3px solid #C9A84C;">
+          <p style="margin:0;color:#333;font-weight:400;">✅ الدفع اليوم → التسليم بعد 30 يوماً → السعر والكمية محددة مسبقاً</p>
+        </div>
+      </div>
+      <div class="split-image" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" alt="Commerce" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
 
+<!-- ===== HADITH ===== -->
+<div class="hadith-box" data-aos="fade-up">
+  <p class="hadith-source">رواه البخاري ومسلم</p>
+  <div class="hadith-arabic">مَن أسلفَ في شيءٍ فليسلفْ في كيلٍ معلومٍ، ووزنٍ معلومٍ، إلى أجلٍ معلومٍ</div>
+  <p class="hadith-meaning">عن ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم قال : « من أسلف في شيء فليسلف في كيل معلوم ووزن معلوم إلى أجل معلوم »</p>
+</div>
+
+<!-- ===== CONDITIONS ===== -->
 <section class="section section-alt" id="conditions">
   <div class="section-inner">
-    <span class="section-label" id="label-cond">الشروط</span>
-    <h2 id="title-cond">شروط بيع السلم</h2>
-    <p class="subtitle" id="sub-cond">لصحة عقد السلم، يجب توفر هذه الشروط الأربعة الأساسية.</p>
+    <span class="section-label">الشروط</span>
+    <h2>شروط بيع <span class="line-break">السلم الأربعة</span></h2>
+    <p class="subtitle">لصحة عقد السلم، يجب توفر هذه الشروط الأربعة الأساسية.</p>
 
     <div class="grid-4">
-      <div class="card card-condition">
-        <div class="num">1</div>
-        <h4 id="c1-title">دفع الثمن مقدماً</h4>
-        <p id="c1-text">يجب على المشتري دفع كامل الثمن عند إبرام العقد. لا يقبل التأجيل.</p>
+      <div class="card card-condition" data-aos="fade-up">
+        <div class="num">01</div>
+        <h4>دفع الثمن مقدماً</h4>
+        <p>يجب على المشتري دفع كامل الثمن عند إبرام العقد. لا يقبل التأجيل.</p>
       </div>
-      <div class="card card-condition">
-        <div class="num">2</div>
-        <h4 id="c2-title">تحديد السلعة بدقة</h4>
-        <p id="c2-text">يجب معرفة جميع صفاتها: النوع، الجودة، اللون، الحجم، الكمية.</p>
+      <div class="card card-condition" data-aos="fade-up" data-aos-delay="100">
+        <div class="num">02</div>
+        <h4>تحديد السلعة بدقة</h4>
+        <p>يجب معرفة جميع صفاتها: النوع، الجودة، اللون، الحجم، الكمية.</p>
       </div>
-      <div class="card card-condition">
-        <div class="num">3</div>
-        <h4 id="c3-title">تحديد وقت التسليم</h4>
-        <p id="c3-text">يجب تحديد موعد واضح للتسليم.</p>
-        <p><span class="ok" id="c3-ok">&#x2705; صحيح:</span> <span id="c3-ok-text">التسليم بعد 30 يوماً</span></p>
-        <p><span class="no" id="c3-no">&#x274C; غير صحيح:</span> <span id="c3-no-text">التسليم عندما تتوفر السلعة</span></p>
+      <div class="card card-condition" data-aos="fade-up" data-aos-delay="200">
+        <div class="num">03</div>
+        <h4>تحديد وقت التسليم</h4>
+        <p>يجب تحديد موعد واضح للتسليم.</p>
+        <p><span class="ok">✅ صحيح:</span> التسليم بعد 30 يوماً</p>
+        <p><span class="no">❌ غير صحيح:</span> التسليم عندما تتوفر السلعة</p>
       </div>
-      <div class="card card-condition">
-        <div class="num">4</div>
-        <h4 id="c4-title">السلعة قابلة للوصف</h4>
-        <p id="c4-text">يجب أن تكون السلعة قابلة للوصف والتحديد: الملابس، الأجهزة، المواد الغذائية، المنتجات المصنعة.</p>
+      <div class="card card-condition" data-aos="fade-up" data-aos-delay="300">
+        <div class="num">04</div>
+        <h4>السلعة قابلة للوصف</h4>
+        <p>يجب أن تكون السلعة قابلة للوصف والتحديد: الملابس، الأجهزة، المواد الغذائية، المنتجات المصنعة.</p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ===== GALLERY ===== -->
+<div class="gallery">
+  <div class="gallery-track">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400&h=400&fit=crop" alt="" loading="lazy">
+  </div>
+</div>
+
+<!-- ===== DROPSHIPPING ===== -->
 <section class="section" id="dropshipping">
   <div class="section-inner">
-    <span class="section-label" id="label-drop">التحليل</span>
-    <h2 id="title-drop">هل الدروبشيبينغ حلال؟</h2>
-    <p class="subtitle" id="sub-drop">للدروبشيبينغ أكثر من حالة. إليك التحليل المفصل لكل حالة وفق الضوابط الشرعية.</p>
+    <span class="section-label">التحليل</span>
+    <h2>هل الدروبشيبينغ <span class="line-break">حلال؟</span></h2>
+    <p class="subtitle">للدروبشيبينغ أكثر من حالة. إليك التحليل المفصل لكل حالة وفق الضوابط الشرعية.</p>
 
-    <div class="cases">
-      <details class="case-card" open>
-        <summary>
-          <span class="case-icon case-icon-red">&#x274C;</span>
-          <span id="case1-title">الحالة الأولى — الدروبشيبينغ غير الجائز</span>
-        </summary>
-        <div class="case-body">
-          <p id="case1-text">أن يعرض الشخص منتجاً للبيع، ثم عندما يدفع العميل المال يذهب ليشتري المنتج من المورد.</p>
-          <p><strong id="case1-problem">المشكلة:</strong> <span id="case1-problem-text">أنه باع شيئاً لا يملكه.</span></p>
-          <blockquote><span class="no-translate">« لا تَبِعْ ما ليس عندك »</span> — <span id="case1-hadith-source">رواه أبو داود والترمذي</span></blockquote>
-        </div>
-      </details>
+    <div class="split" style="margin-top:0;">
+      <div class="cases">
+        <details class="case-card" open>
+          <summary>
+            <span class="case-icon case-icon-red">✕</span>
+            <span>الحالة الأولى — الدروبشيبينغ غير الجائز</span>
+          </summary>
+          <div class="case-body">
+            <p>أن يعرض الشخص منتجاً للبيع، ثم عندما يدفع العميل المال يذهب ليشتري المنتج من المورد.</p>
+            <p><strong>المشكلة:</strong> أنه باع شيئاً لا يملكه.</p>
+            <blockquote>« لا تَبِعْ ما ليس عندك » — رواه أبو داود والترمذي</blockquote>
+          </div>
+        </details>
 
-      <details class="case-card">
-        <summary>
-          <span class="case-icon case-icon-green">&#x2705;</span>
-          <span id="case2-title">الحالة الثانية — بطريقة بيع السلم</span>
-        </summary>
-        <div class="case-body">
-          <p id="case2-text">يمكن أن يكون جائزاً إذا تحققت شروط بيع السلم:</p>
-          <ul>
-            <li id="case2-li1">يعرض البائع منتجاً في متجره</li>
-            <li id="case2-li2">يدفع العميل الثمن مقدماً</li>
-            <li id="case2-li3">تكون السلعة محددة بدقة (النوع، الموديل، اللون، الحجم، الجودة)</li>
-            <li id="case2-li4">يحدد وقت التسليم (مثال: التسليم بعد 15 يوماً)</li>
-            <li id="case2-li5">يلتزم البائع بتوفير المنتج وتسليمه</li>
-          </ul>
-        </div>
-      </details>
+        <details class="case-card">
+          <summary>
+            <span class="case-icon case-icon-green">✓</span>
+            <span>الحالة الثانية — بطريقة بيع السلم</span>
+          </summary>
+          <div class="case-body">
+            <p>يمكن أن يكون جائزاً إذا تحققت شروط بيع السلم:</p>
+            <ul>
+              <li>يعرض البائع منتجاً في متجره</li>
+              <li>يدفع العميل الثمن مقدماً</li>
+              <li>تكون السلعة محددة بدقة (النوع، الموديل، اللون، الحجم، الجودة)</li>
+              <li>يحدد وقت التسليم (مثال: التسليم بعد 15 يوماً)</li>
+              <li>يلتزم البائع بتوفير المنتج وتسليمه</li>
+            </ul>
+          </div>
+        </details>
 
-      <details class="case-card">
-        <summary>
-          <span class="case-icon case-icon-blue">&#x1F91D;</span>
-          <span id="case3-title">الحالة الثالثة — عن طريق الوكالة</span>
-        </summary>
-        <div class="case-body">
-          <p id="case3-text">يمكن للشخص أن يكون وسيطاً.</p>
-          <p><strong id="case3-example-label">مثال:</strong> <span id="case3-example-text">يقول للعميل: « سأشتري لك هذا المنتج مقابل عمولة. »</span></p>
-          <p id="case3-explanation">هنا هو لا يبيع منتجاً لا يملكه، بل يقدم خدمة شراء.</p>
-        </div>
-      </details>
+        <details class="case-card">
+          <summary>
+            <span class="case-icon case-icon-blue">↻</span>
+            <span>الحالة الثالثة — عن طريق الوكالة</span>
+          </summary>
+          <div class="case-body">
+            <p>يمكن للشخص أن يكون وسيطاً.</p>
+            <p><strong>مثال:</strong> يقول للعميل: « سأشتري لك هذا المنتج مقابل عمولة. »</p>
+            <p>هنا هو لا يبيع منتجاً لا يملكه، بل يقدم خدمة شراء.</p>
+          </div>
+        </details>
+      </div>
+      <div class="split-image" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" alt="Dropshipping" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
 
+<!-- ===== DIAGRAM ===== -->
 <section class="section section-alt">
   <div class="section-inner">
-    <span class="section-label" id="label-diagram">مخطط</span>
-    <h2 id="title-diagram">خطوات عقد السلم</h2>
-    <p class="subtitle" id="sub-diagram">مسيرة السلم مبسطة في 4 خطوات.</p>
+    <span class="section-label">مخطط</span>
+    <h2>خطوات عقد <span class="line-break">السلم</span></h2>
+    <p class="subtitle">مسيرة السلم مبسطة في 4 خطوات.</p>
 
     <div class="diagram">
-      <div class="step">
-        <div class="step-num">1</div>
-        <p id="diag1">العميل يطلب<br>ويدفع مقدماً</p>
-      </div>
-      <span class="arrow">&#x2190;</span>
-      <div class="step">
-        <div class="step-num">2</div>
-        <p id="diag2">مواصفات<br>دقيقة للسلعة</p>
-      </div>
-      <span class="arrow">&#x2190;</span>
-      <div class="step">
-        <div class="step-num">3</div>
-        <p id="diag3">مدة تسليم<br>محددة ومعروفة</p>
-      </div>
-      <span class="arrow">&#x2190;</span>
-      <div class="step">
-        <div class="step-num">4</div>
-        <p id="diag4">البائع يسلم<br>السلعة في الأجل</p>
-      </div>
+      <div class="step"><div class="step-num">1</div><p>العميل يطلب ويدفع مقدماً</p></div>
+      <span class="arrow">←</span>
+      <div class="step"><div class="step-num">2</div><p>مواصفات دقيقة للسلعة</p></div>
+      <span class="arrow">←</span>
+      <div class="step"><div class="step-num">3</div><p>مدة تسليم محددة ومعروفة</p></div>
+      <span class="arrow">←</span>
+      <div class="step"><div class="step-num">4</div><p>البائع يسلم السلعة في الأجل</p></div>
     </div>
   </div>
 </section>
 
+<!-- ===== CONCLUSION ===== -->
 <section class="section section-dark" id="conclusion">
   <div class="section-inner">
-    <span class="section-label" id="label-conc" style="color:#5eead4;">الخاتمة</span>
-    <h2 id="title-conc">الخلاصة</h2>
-    <p class="subtitle" id="sub-conc" style="color:rgba(255,255,255,0.4);">ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.</p>
+    <span class="section-label">الخاتمة</span>
+    <h2 style="color:#fff;">الخلاصة</h2>
+    <p class="subtitle">ملخص واضح للأحكام الإسلامية بخصوص السلم والدروبشيبينغ.</p>
 
-    <div class="grid-2">
-      <div class="card-dark">
-        <span class="tag" id="conc1-status" style="background:rgba(44,164,171,0.12);color:#5eead4;">&#x2705; حلال</span>
-        <h3 id="conc1-title">بيع السلم</h3>
-        <p id="conc1-text">بيع السلم هو عقد حلال في الإسلام، <strong>بشرط</strong> توفر شروطه الأربعة: دفع الثمن مقدماً، تحديد السلعة بدقة، تحديد أجل التسليم، كون السلعة قابلة للوصف.</p>
+    <div class="split" style="margin-top:0;">
+      <div class="card-dark-card" data-aos="fade-up">
+        <span style="display:inline-block;background:rgba(201,168,76,0.12);color:#C9A84C;padding:4px 14px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:16px;">✅ حلال</span>
+        <h3 style="color:#fff;font-family:'Playfair Display',serif;font-size:24px;margin-bottom:12px;">بيع السلم</h3>
+        <p style="color:rgba(255,255,255,0.5);font-size:15px;line-height:1.9;">بيع السلم هو عقد حلال في الإسلام، <strong style="color:#C9A84C;">بشرط</strong> توفر شروطه الأربعة: دفع الثمن مقدماً، تحديد السلعة بدقة، تحديد أجل التسليم، كون السلعة قابلة للوصف.</p>
       </div>
-      <div class="card-dark">
-        <span class="tag" id="conc2-status" style="background:rgba(255,179,0,0.12);color:#fde68a;">&#x26A0; حسب الحالة</span>
-        <h3 id="conc2-title">الدروبشيبينغ</h3>
-        <p>
-          <span style="color:#f87171;"><span id="conc2-no-label">&#x274C; غير جائز:</span></span> <span id="conc2-no-text">بيع منتجات لا يملكها الشخص بدون عقد صحيح.</span><br>
-          <span style="color:#5eead4;"><span id="conc2-yes-label">&#x2705; جائز:</span></span> <span id="conc2-yes-text">إذا كان بطريقة بيع السلم أو الوكالة.</span><br>
-          <span style="color:#93c5fd;"><span id="conc2-agency-label">&#x1F91D; الوكالة:</span></span> <span id="conc2-agency-text">العمل كوسيط مقابل عمولة.</span>
+      <div class="card-dark-card" data-aos="fade-up" data-aos-delay="150">
+        <span style="display:inline-block;background:rgba(255,255,255,0.06);color:#999;padding:4px 14px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:16px;">⚠️ حسب الحالة</span>
+        <h3 style="color:#fff;font-family:'Playfair Display',serif;font-size:24px;margin-bottom:12px;">الدروبشيبينغ</h3>
+        <p style="color:rgba(255,255,255,0.5);font-size:15px;line-height:1.9;">
+          <span style="color:#f87171;">❌ غير جائز:</span> بيع منتجات لا يملكها الشخص بدون عقد صحيح.<br>
+          <span style="color:#C9A84C;">✅ جائز:</span> إذا كان بطريقة بيع السلم أو الوكالة.<br>
+          <span style="color:#93c5fd;">↻ الوكالة:</span> العمل كوسيط مقابل عمولة.
         </p>
       </div>
     </div>
 
-    <div class="rule-box">
-      <div class="rule-arabic no-translate">لا تَبِعْ ما ليس عندَك</div>
-      <p id="rule-text">« لا تَبِعْ ما ليس عندك » — القاعدة الذهبية، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.</p>
+    <div style="margin-top:60px;padding:40px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:4px;text-align:center;" data-aos="fade-up">
+      <div style="font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,32px);color:#C9A84C;margin-bottom:12px;line-height:1.6;">لا تَبِعْ ما ليس عندَك</div>
+      <p style="color:rgba(255,255,255,0.35);font-size:14px;line-height:1.8;">« لا تَبِعْ ما ليس عندك » — القاعدة الذهبية، إلا في العقود التي أجازها الشرع مثل بيع السلم بشروطه.</p>
     </div>
   </div>
 </section>
 
+<!-- ===== FOOTER ===== -->
 <footer>
-  <p id="footer-text">&copy; 2026 الدليل</p>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">الدليل</a>
+      <p>دليل شرعي واضح ومنظم لبيع السلم والدروبشيبينغ، معتمد على القرآن والسنة.</p>
+    </div>
+    <div class="footer-col">
+      <h4>الأقسام</h4>
+      <a href="#salam">بيع السلم</a>
+      <a href="#conditions">الشروط</a>
+      <a href="#dropshipping">الدروبشيبينغ</a>
+      <a href="#conclusion">الخاتمة</a>
+    </div>
+    <div class="footer-col">
+      <h4>المراجع</h4>
+      <a href="#">القرآن الكريم</a>
+      <a href="#">السنة النبوية</a>
+      <a href="#">أحكام المعاملات</a>
+    </div>
+    <div class="footer-col">
+      <h4>تواصل</h4>
+      <a href="#">بريد إلكتروني</a>
+      <a href="#">تويتر</a>
+      <a href="#">تلغرام</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 الدليل. جميع الحقوق محفوظة.</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Twitter">𝕏</a>
+      <a href="#" aria-label="Telegram">✈</a>
+      <a href="#" aria-label="Email">✉</a>
+    </div>
+  </div>
 </footer>
 
+<!-- ===== SCRIPTS ===== -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
+AOS.init({once:true,offset:120});
 
-
-document.querySelectorAll('#nav a').forEach(function(a){
-  a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')});
+// Mobile menu
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
 });
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){
+    document.getElementById('nav').classList.remove('open');
+  });
+});
+
+// Gallery pause on hover
+var track = document.querySelector('.gallery-track');
+if(track){
+  track.addEventListener('mouseenter',function(){this.style.animationPlayState='paused'});
+  track.addEventListener('mouseleave',function(){this.style.animationPlayState='running'});
+}
 </script>
 </body>
 </html>
